@@ -89,7 +89,7 @@ The screenshots folder includes:
 \- Personal Profile Form
 ![Personal Profile Form](screenshot/Personal%20Profile%20Form.png)
 
-\- Submitted Profile Information
-![Submitted Profile Information](screenshot/Submitted%20Profile%20Information.png)
+\- Submitted Profile 
+![Submitted Profile](screenshot/Submitted%20Profile.png)
 
 
